@@ -1,0 +1,19 @@
+/* fonts */
+@font-face{
+    font-family: ibm ;
+    src: url("/public/fonts/ibm/IBMPlexSansArabic-Bold.ttf") ;
+      font-weight: 500;
+}
+@font-face{
+    font-family: ibm ;
+    src: url("/public/fonts/ibm/IBMPlexSansArabic-ExtraLight.ttf") ;
+      font-weight: 500;
+}
+@font-face{
+    font-family: ibm ;
+    src: url("/public/fonts/ibm/IBMPlexSansArabic-Light.ttf") ;
+      font-weight: 500;
+}
+/* ----fonts */
+
+
