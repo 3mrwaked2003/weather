@@ -90,7 +90,7 @@ function App() {
 
             {/* date&CITE*/}
             <div className='flex flex-col sm:flex-row items-center justify-between w-full mb-6'>
-              <Typography variant="h3" className='font-semibold'>{temp.country || t("cairo")}</Typography>
+              <Typography variant="h3" className='font-semibold'>{ t("cairo")}</Typography>
               <Typography variant="h6" className='text-gray-600'>{DateAndTime}</Typography>
             </div>
 
